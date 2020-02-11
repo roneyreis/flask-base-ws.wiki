@@ -15,9 +15,7 @@ deletar_compra
 
 exemplo do método criar_compra:
 (image que a tabela Compras tem os atributos data e valor)
-`asdasdas`
-`
-@app.route("/api/compras/criar", methods=["POST"])
+`@app.route("/api/compras/criar", methods=["POST"])
 
 def criar_compra():
     if not request.json or not 'data' in request.json:
@@ -39,7 +37,9 @@ def criar_compra():
     return jsonify({'result': True})
 
     # se não deu certo, retornar
-    return jsonify({'result': False})
+    return jsonify({'result': False})`
+`
+
 `
 
 Link de referência: https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask
