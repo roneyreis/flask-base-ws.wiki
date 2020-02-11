@@ -14,8 +14,8 @@ deletar_compra
 
 exemplo do método criar_compra:
 (image que a tabela Compras tem os atributos data e valor)
-`
-@app.route('/api/compras/criar', methods=['POST'])
+
+`@app.route("/api/compras/criar", methods=["POST"])
 def criar_compra():
     if not request.json or not 'data' in request.json:
         abort(400)
